@@ -9,5 +9,34 @@
   "harness_revision": "7c4d354f939d2feac97eac7fb0ee0a1ef09fe091",
   "repository": "lean4human/L4H-20261209-175251-1C1A-Companion-formula-T-n-n-1-n",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "reading": {
+        "en": {
+          "statement": "With $T(n,k)$ as in the edge-collision ratio target (the number of length-$k$ walks $(x_0,\\dots,x_k)$ from the fixed vertex $v$ in the complete looped digraph on $n$ labeled vertices whose first $k-1$ edges are distinct, whose last edge repeats an earlier edge, and which visit every vertex): for every $n\\ge1$ and every vertex $v$, $T(n,n+1)=n!$.",
+          "title": "Companion formula $T(n,n+1)=n!$",
+          "value": "This is the first companion FORMULA of OEIS A396659 and gives the first nonzero column of the triangle.\n\nThe argument is elementary. The prefix $(x_0,\\dots,x_n)$ must cover all vertices with one repeated occurrence at $x_n$. This gives a permutation of the vertices starting at $v$, together with a free choice of the final vertex $x_n$. Counting these choices gives $n!$. The case $n=1$ is the single walk $(v,v,v)$."
+        },
+        "zh": {
+          "statement": "设 $T(n,k)$ 同边碰撞比目标中的定义（在 $n$ 个带标号顶点的完全带环有向图中，从固定顶点 $v$ 出发、长度为 $k$ 的游走 $(x_0,\\dots,x_k)$ 的个数，要求前 $k-1$ 条边两两不同，最后一条边与某条更早的边相同，且访问每个顶点）。则对每个 $n\\ge1$ 和每个顶点 $v$，$T(n,n+1)=n!$。",
+          "title": "伴随公式 $T(n,n+1)=n!$",
+          "value": "这是 OEIS A396659 的第一条伴随 FORMULA，给出三角形的第一个非零列。\n\n论证是初等的。前缀 $(x_0,\\dots,x_n)$ 必须覆盖所有顶点，且在 $x_n$ 处恰有一次重复出现。这对应于以 $v$ 开头的顶点排列，再加上末顶点 $x_n$ 的自由选择。对这些选择计数即得 $n!$。$n=1$ 的情形是唯一的游走 $(v,v,v)$。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Haobo Ma",
+          "Wenlin Zhang"
+        ],
+        "locator": "quote_1: bytes 2653..2774 sha256 3b06b4197f099232e58f9b85ee4ba01a52acbac568edc75b5233fa288ad9344f",
+        "path": "README.md",
+        "prior_credit": "{\"authors\": [{\"affiliation\": \"ChronoAI Pte Ltd, Singapore\", \"name\": \"Haobo Ma\"}, {\"affiliation\": \"National University of Singapore; ChronoAI Pte Ltd, Singapore\", \"name\": \"Wenlin Zhang\"}], \"concept_doi\": \"10.5281/zenodo.23885974\", \"current_version\": 4, \"doi\": \"10.5281/zenodo.23885975\", \"license\": \"CC-BY-4.0\", \"source\": {\"bytes\": 12767, \"sha256\": \"d74e5e49909c55c1e46eb9639136c83beef7283b09d81537e79ec0c3b730e054\", \"url\": \"/api/v1/collected-papers/oeis-a396659-edge-collision-ratio/files/source?version=4\"}, \"work\": \"oeis-a396659-edge-collision-ratio\"}",
+        "revision": "32e11a3b202d44530740737a6677ccabf43397a3",
+        "sha256": "7a4cc7fa74417f770be984f19668a7ab30913c5ba670594c9957633ee77360b2"
+      },
+      "state": "preparing",
+      "target_digest": "1fe87f392b4bdc5808b367ad47c82c0c45f1666c2dbfaa0e169a754cdee122ed"
+    }
+  }
 }
