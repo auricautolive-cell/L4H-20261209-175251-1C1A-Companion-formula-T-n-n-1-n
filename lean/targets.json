@@ -24,6 +24,30 @@
           "value": "这是 OEIS A396659 的第一条伴随 FORMULA，给出三角形的第一个非零列。\n\n论证是初等的。前缀 $(x_0,\\dots,x_n)$ 必须覆盖所有顶点，且在 $x_n$ 处恰有一次重复出现。这对应于以 $v$ 开头的顶点排列，再加上末顶点 $x_n$ 的自由选择。对这些选择计数即得 $n!$。$n=1$ 的情形是唯一的游走 $(v,v,v)$。"
         }
       },
+      "review": {
+        "boundary_cases": "$n=1$ included: only the loop, walk $(v,v,v)$, $T(1,2)=1=1!$. $n=0$ excluded (no vertex).",
+        "correspondence": {
+          "conclusion": "$T(n,n+1)=n!$.",
+          "correspondence": "It uses the same faithful encoding of T as c1 and states `∀ n ≥ 1, ∀ v : Fin n, T(n, n+1) = n!`, which matches the source's 'Moreover, for every n≥1, T(n,n+1)=n!'. Fixing the start vertex v and quantifying over all of them is faithful, because the source fixes an arbitrary v and the count does not depend on which one. The n=1 boundary is included as the source requires (T(1,2)=1), and n=0 is correctly excluded.",
+          "definitions": "$T(n,k)$ as in c1: number of length-$k$ walks $(x_0,\\dots,x_k)$ from the fixed vertex $v$ in the complete looped digraph on $n$ labeled vertices whose first $k-1$ edges are distinct, whose last edge repeats an earlier edge, and which visit every vertex.",
+          "hypotheses": "$n\\ge1$.",
+          "reviewer": "site-review-tRzVLyZen-yvSxvLa6IXg97CYeBZ1_rREQdWs7Hdy3Y",
+          "scope": "Original curated target direct-08f777e56653f3b7744fc8d2 / written-result only. Source classification and authors retained. No formal proof or new authorship is asserted.",
+          "source_statement": "With $T(n,k)$ as in the edge-collision ratio target (the number of length-$k$ walks $(x_0,\\dots,x_k)$ from the fixed vertex $v$ in the complete looped digraph on $n$ labeled vertices whose first $k-1$ edges are distinct, whose last edge repeats an earlier edge, and which visit every vertex): for every $n\\ge1$ and every vertex $v$, $T(n,n+1)=n!$."
+        },
+        "dependencies": "Elementary: the prefix $(x_0,\\dots,x_n)$ covers all vertices with one repeated occurrence $x_n$, giving a permutation starting at $v$ and a free choice of $x_n$.",
+        "domains": "$n\\in\\mathbb N$, $v\\in V=\\{0,\\dots,n-1\\}$.",
+        "evidence": {
+          "audit_sha256": "eaaeabfa17589143431739607050d0d284c44743d4037b99f2f4d928d3f5effe",
+          "owner_pull_request": 1,
+          "proposal_sha256": "c52240dc7b15ee137ea58b59da6d007d272303eb68896d3324d7c36c9be5afec"
+        },
+        "nonvacuity": "Any $n\\ge1$ with a vertex $v$; e.g. $n=1$ gives $T(1,2)=1$ as the source notes ($E_1(v)=T(1,2)=1$).",
+        "preparer": "site-publication-32e11a3b202d44530740737a6677ccabf43397a3",
+        "reviewer": "site-review-tRzVLyZen-yvSxvLa6IXg97CYeBZ1_rREQdWs7Hdy3Y",
+        "source_sha256": "7a4cc7fa74417f770be984f19668a7ab30913c5ba670594c9957633ee77360b2",
+        "target_digest": "1fe87f392b4bdc5808b367ad47c82c0c45f1666c2dbfaa0e169a754cdee122ed"
+      },
       "source": {
         "authors": [
           "Haobo Ma",
@@ -35,7 +59,7 @@
         "revision": "32e11a3b202d44530740737a6677ccabf43397a3",
         "sha256": "7a4cc7fa74417f770be984f19668a7ab30913c5ba670594c9957633ee77360b2"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "1fe87f392b4bdc5808b367ad47c82c0c45f1666c2dbfaa0e169a754cdee122ed"
     }
   }
